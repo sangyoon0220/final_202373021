@@ -1,7 +1,7 @@
 # 따릉이 대여 예측 앱 (기말 프로젝트, B 그룹)
 
 - 데이터: `따릉이_B.csv` (23·24학번 그룹, 강의 저장소 practice/chapter14/data)
-- Streamlit 앱 주소: TODO 배포 후 주소 적기
+- Streamlit 앱 주소: https://202373021sangyoon-final.streamlit.app/
 
 ## 1. 문제
 
