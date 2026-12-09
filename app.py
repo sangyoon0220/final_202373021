@@ -7,7 +7,7 @@
   모델을 앱 안에서 다시 학습하는 것, raw/ 원본을 읽는 것
 - 실패 시 동작: 모델 파일이 없으면 오류 안내를 보여 주고 멈춘다
 디자인: 색은 .streamlit/config.toml, 카드·글꼴 모양은 아래 STYLE, 캐릭터 그림은 assets/penguins.png
-(13장 실습 '따르릉야르릉' 앱의 디자인을 이어서 썼다)
+(13장 실습에서 했던 따릉이 대여소 과제 앱의 디자인을 이어서 썼다)
 """
 import base64
 from pathlib import Path
